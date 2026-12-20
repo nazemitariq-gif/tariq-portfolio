@@ -367,6 +367,10 @@ function App() {
               <a className="contact-card" href="https://github.com/nazemitariq-gif" target="_blank" rel="noreferrer">
                 <span>GITHUB</span><strong>Explore my work ↗</strong>
               </a>
+              <a className="contact-card" href="mailto:nazemitariq@gmail.com">
+                <span>EMAIL</span>
+                <strong>Send me an email ↗</strong>
+              </a>
             </div>
           </div>
         </section>
